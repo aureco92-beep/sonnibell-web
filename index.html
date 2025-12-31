@@ -6,6 +6,8 @@
     <title>Las Especialidades de Sonnybell</title>
     <!-- FontAwesome para iconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts para Black Chancery -->
+    <link href="https://fonts.googleapis.com/css2?family=Black+Chancery&display=swap" rel="stylesheet">
     <style>
         :root {
             --primary: #9932CC;
@@ -14,6 +16,7 @@
             --light: #f0b9b9;
             --success: #388E3C;
             --danger: #D32F2F;
+            --red-brillante: #FF0000;
         }
         
         * {
@@ -61,12 +64,16 @@
         }
         
         .logo h1 {
-            font-size: 1.8rem;
+            font-size: 2.2rem; /* Aumentado 4 puntos (era 1.8rem) */
             color: var(--primary);
         }
         
         .logo span {
-            color: var(--secondary);
+            font-family: 'Black Chancery', cursive; /* Aplicada fuente Black Chancery */
+            color: var(--red-brillante); /* Color rojo brillante */
+            font-size: 2.6rem; /* 4 puntos más grande que el resto del título */
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
         }
         
         .nav-icons {
@@ -1115,6 +1122,9 @@
             &copy; 2025 Las Especialidades de Sonnybell. Todos los derechos reservados.
         </div>
     </footer>
+
+    <!-- Notificación -->
+    <div class="notification" id="notification"></div>
 
     <script>
         // Datos de productos CON IMÁGENES REALES
